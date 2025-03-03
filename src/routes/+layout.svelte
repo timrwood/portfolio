@@ -9,6 +9,7 @@
     <a href="/" class="text-xl p-3 tracking-widest">Tim Wood</a>
     <div class="shrink flex text-l text-slate-700">
       <a href="/projects" class="p-3">Projects</a>
+      <a href="/craft" class="p-3">Craft</a>
       <a href="/about" class="p-3">About</a>
     </div>
   </nav>

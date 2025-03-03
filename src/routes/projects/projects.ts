@@ -10,7 +10,6 @@ import chicagoFrame from './chicago-frame/project';
 import twelveBrickWalls from './twelve-brick-walls/project';
 import polarAndCartesian from './polar-and-cartesian/project';
 import verticalAndHorizontal from './vertical-and-horizontal/project';
-import tinyHouses from './tiny-houses/project';
 import playFrame from './play-frame/project';
 
 const TBD = [
@@ -19,8 +18,7 @@ const TBD = [
   theMonasticPath,
   chicagoFrame,
   polarAndCartesian,
-  verticalAndHorizontal,
-  tinyHouses
+  verticalAndHorizontal
 ];
 
 export default [
