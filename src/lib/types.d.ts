@@ -9,6 +9,14 @@ type Project = {
   description: string[];
 };
 
+type Craft = {
+  slug: string;
+  title: string;
+  description: string;
+  coverImage: ImageWithColor;
+  images: ImageWithColor[];
+};
+
 type ImageWithColor = {
   src: string;
   width: number;
@@ -17,7 +25,7 @@ type ImageWithColor = {
   hasAlpha: boolean;
   color: string;
 };
-declare module '*?as=withColor' {
+declare module '*as=withColor' {
   var img: ImageWithColor;
   export default img;
 }

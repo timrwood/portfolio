@@ -1,3 +1,4 @@
-import tinyHouses from './tiny-houses/project';
+import tinyHouses from './tiny-houses/craft';
+import tileScenes from './tile-scenes/craft';
 
-export default [tinyHouses] as Project[];
+export default [tinyHouses, tileScenes] as Craft[];
