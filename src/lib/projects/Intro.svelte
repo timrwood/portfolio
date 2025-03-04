@@ -1,7 +1,11 @@
 <script lang="ts">
   import Img from '$lib/Img.svelte';
 
-  export let project: Project;
+  interface Props {
+    project: Project;
+  }
+
+  let { project }: Props = $props();
 </script>
 
 <svelte:head>

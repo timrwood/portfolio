@@ -1,5 +1,9 @@
 <script lang="ts">
-  export let id: string;
+  interface Props {
+    id: string;
+  }
+
+  let { id }: Props = $props();
 </script>
 
 <div class="m-[0_-50vw] w-[100vw] relative left-1/2 right-1/2 bg-slate-900 py-24">

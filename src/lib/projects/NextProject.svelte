@@ -2,7 +2,11 @@
   import Img from '$lib/Img.svelte';
   import projects from '../../routes/projects/projects';
 
-  export let project: Project;
+  interface Props {
+    project: Project;
+  }
+
+  let { project }: Props = $props();
 
   const projectIndex = projects.findIndex((p) => p.slug === project.slug);
   const nextProject = projects[projectIndex + 1] || projects[0];

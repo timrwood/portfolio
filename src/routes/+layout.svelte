@@ -1,5 +1,7 @@
-<script>
+<script lang="ts">
   import '../app.css';
+
+  let { children }: Props = $props();
 </script>
 
 <div class="fixed inset-x-0 z-50 bg-slate-50/80 backdrop-blur-sm">
@@ -15,5 +17,5 @@
 </div>
 
 <div class="xl:container mx-auto py-16 px-3">
-  <slot />
+  {@render children()}
 </div>

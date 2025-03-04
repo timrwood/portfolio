@@ -25,22 +25,26 @@
 <FullBleed image={fullBleed1Image} />
 
 <SplitView align="center" spacing="1|1">
-  <FourImages
-    slot="left"
-    src1={square1Image}
-    alt1="A brick material sample with the name 'Elizabet' engraved in it"
-    src2={square2Image}
-    alt2="A stainless steel material sample with the name 'Dorothy' engraved in it"
-    src3={square3Image}
-    alt3="A plastic material sample with the name 'Helen' engraved in it"
-    src4={square4Image}
-    alt4="A styrofoam material sample with the name 'Jennifer' engraved in it"
-  />
-  <Image
-    slot="right"
-    src={square5Image}
-    alt="A graph of different cultures and material availibilities over time"
-  />
+  {#snippet left()}
+    <FourImages
+      
+      src1={square1Image}
+      alt1="A brick material sample with the name 'Elizabet' engraved in it"
+      src2={square2Image}
+      alt2="A stainless steel material sample with the name 'Dorothy' engraved in it"
+      src3={square3Image}
+      alt3="A plastic material sample with the name 'Helen' engraved in it"
+      src4={square4Image}
+      alt4="A styrofoam material sample with the name 'Jennifer' engraved in it"
+    />
+  {/snippet}
+  {#snippet right()}
+    <Image
+      
+      src={square5Image}
+      alt="A graph of different cultures and material availibilities over time"
+    />
+  {/snippet}
 </SplitView>
 
 

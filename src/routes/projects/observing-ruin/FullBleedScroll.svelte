@@ -1,5 +1,9 @@
 <script lang="ts">
-  export let image: ImageWithColor;
+  interface Props {
+    image: ImageWithColor;
+  }
+
+  let { image }: Props = $props();
 </script>
 
 <div
