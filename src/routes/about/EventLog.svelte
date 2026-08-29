@@ -20,8 +20,6 @@
 </script>
 
 <div class="px-3" {onpointermovecapture}>
-  <h2 class="pb-16 text-3xl font-bold tracking-widest uppercase">Life Timeline</h2>
-
   <div class="sticky top-0 z-10 -mt-16 border-b border-slate-300 bg-slate-50 pt-16 pb-2">
     <div class="flex justify-between text-sm sm:text-base">
       <div>Birth</div>
