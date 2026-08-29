@@ -100,7 +100,17 @@ addEvent('Employer', '2013-01', '2015-05', 'Cocktail Recipe App');
 addEvent('Employer', '2014-09', '2015-10', 'Social Media Platform');
 addEvent('Employer', '2015-10', '2021-12', 'Fintech Startup');
 addEvent('Employer', '2022-01', '2022-09', 'Hospitality Startup');
-addEvent('Employer', '2024-05', '2024-09', 'Architecture Firm');
-addEvent('Employer', '2022-10', toPresent, 'Fintech Startup');
+addEvent('Employer', '2024-05', '2024-09', 'Architecture Internship');
+addEvent('Employer', '2022-10', '2025-10', 'Fintech Startup');
+addEvent('Employer', '2025-10', toPresent, 'Architecture Firm');
+
+addEvent('Transportation', '2002-07', '2004-09', '1994 Jeep Wrangler');
+addEvent('Transportation', '2004-09', '2008-05', 'Chicago Public Transit');
+addEvent('Transportation', '2006-09', '2014-01', '1995 Mitsubishi Mirage');
+addEvent('Transportation', '2009-02', '2012-12', '1992 Ford Mustang');
+addEvent('Transportation', '2012-07', '2017-01', '2002 Honda Civic');
+addEvent('Transportation', '2014-01', '2015-02', 'Portlando Public Transit');
+addEvent('Transportation', '2017-01', toPresent, '2008 Volkswagen Passat');
+addEvent('Transportation', '2018-08', toPresent, 'Metra BNSF');
 
 export default categories;
